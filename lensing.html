@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Gravitational Lensing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h3>Gravitational Lensing – symulacja</h3>
+
+<div>
+    Masa czarnej dziury: <input type="range" min="50" max="300" id="massRange" value="150">
+</div>
+
+<svg id="canvas" width="800" height="400" style="border:1px solid black">
+    <circle id="blackHole" cx="400" cy="200" r="20" fill="black"></circle>
+</svg>
+
+<button class="btn-simulation" onclick="startSimulation()">Start symulacji</button>
+
+<script src="script.js"></script>
+</body>
+</html>
